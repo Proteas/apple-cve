@@ -11,285 +11,322 @@
 ## Modules
 | Index | Module Name        | CVE Count |
 |:-----:|:------------------ |:---------:|
-| 1 | WebKit | 120 |
-| 2 | Kernel | 112 |
-| 3 | ImageIO | 36 |
-| 4 | Security | 21 |
-| 5 | Model I/O | 21 |
-| 6 | SceneKit | 19 |
-| 7 | SMB | 18 |
-| 8 | Spotlight | 17 |
-| 9 | CUPS | 17 |
-| 10 | Siri | 15 |
-| 11 | CoreMedia | 15 |
-| 12 | HFS | 14 |
-| 13 | Wi-Fi | 13 |
-| 14 | Screen Sharing Server | 13 |
-| 15 | CoreStorage | 13 |
-| 16 | AVEVideoEncoder | 11 |
-| 17 | Disk Images | 11 |
-| 18 | Bluetooth | 10 |
-| 19 | CoreServices | 10 |
-| 20 | LaunchServices | 10 |
-| 21 | CoreAudio | 10 |
-| 22 | WebRTC | 10 |
-| 23 | Heimdal | 9 |
-| 24 | Shortcuts | 9 |
-| 25 | Multi-Touch | 9 |
-| 26 | PackageKit | 9 |
-| 27 | System Settings | 9 |
-| 28 | StorageKit | 9 |
-| 29 | Apple Neural Engine | 9 |
-| 30 | Accounts | 8 |
-| 31 | APFS | 8 |
-| 32 | Audio | 8 |
-| 33 | mDNSResponder | 8 |
-| 34 | Messages | 8 |
-| 35 | Foundation | 8 |
-| 36 | Mail | 7 |
-| 37 | udf | 7 |
-| 38 | AppleMobileFileIntegrity | 7 |
-| 39 | GPU Drivers | 7 |
-| 40 | Sandbox | 7 |
-| 41 | WebDAV | 7 |
-| 42 | apache | 6 |
-| 43 | FontParser | 6 |
-| 44 | App Store | 6 |
-| 45 | libxpc | 6 |
-| 46 | quarantine | 6 |
-| 47 | Printing | 6 |
-| 48 | iCloud | 6 |
-| 49 | Contacts | 6 |
-| 50 | CoreUI | 6 |
-| 51 | curl | 5 |
-| 52 | AppleAVD | 5 |
-| 53 | Remote Management | 5 |
-| 54 | DesktopServices | 5 |
-| 55 | smbx | 5 |
-| 56 | TCC | 5 |
-| 57 | Photos Storage | 5 |
-| 58 | MediaRemote | 5 |
-| 59 | Archive Utility | 5 |
-| 60 | Accessibility | 5 |
-| 61 | Sandbox Profiles | 5 |
-| 62 | Apple Account | 5 |
-| 63 | Baseband | 5 |
-| 64 | WindowServer | 4 |
-| 65 | RealityKit | 4 |
-| 66 | IOKit | 4 |
-| 67 | Storage | 4 |
-| 68 | libarchive | 4 |
-| 69 | AppleRAID | 4 |
-| 70 | ppp | 4 |
-| 71 | CoreGraphics | 4 |
-| 72 | BOM | 4 |
-| 73 | App Intents | 4 |
-| 74 | CloudKit | 4 |
-| 75 | Game Center | 4 |
-| 76 | Telephony | 4 |
-| 77 | Apple Intelligence | 4 |
-| 78 | File Bookmark | 3 |
-| 79 | IOMobileFrameBuffer | 3 |
-| 80 | IOHIDFamily | 3 |
-| 81 | IOGPUFamily | 3 |
-| 82 | dyld | 3 |
-| 83 | configd | 3 |
-| 84 | CoreSymbolication | 3 |
-| 85 | Core Bluetooth | 3 |
-| 86 | Calendar | 3 |
-| 87 | WebKit Canvas | 3 |
-| 88 | WebKit Process Model | 3 |
-| 89 | CoreText | 3 |
-| 90 | Crash Reporter | 3 |
-| 91 | CoreUtils | 3 |
-| 92 | UIKit | 3 |
-| 93 | Safari | 3 |
-| 94 | NetAuth | 3 |
-| 95 | Quick Look | 3 |
-| 96 | NetworkExtension | 3 |
-| 97 | ATS | 3 |
-| 98 | afpfs | 3 |
-| 99 | exFAT | 3 |
-| 100 | Accelerate Framework | 3 |
-| 101 | Icons | 2 |
-| 102 | Compression | 2 |
-| 103 | Books | 2 |
-| 104 | ColorSync | 2 |
-| 105 | Control Center | 2 |
-| 106 | Directory Utility | 2 |
-| 107 | SecurityAgent | 2 |
-| 108 | ArchiveService | 2 |
-| 109 | HomeKit | 2 |
-| 110 | Screen Time | 2 |
-| 111 | SpringBoard | 2 |
-| 112 | Power Management | 2 |
-| 113 | Maps | 2 |
-| 114 | FileProvider | 2 |
-| 115 | GPUTools | 2 |
-| 116 | AppleJPEG | 2 |
-| 117 | Music | 2 |
-| 118 | AppleKeyStore | 2 |
-| 119 | Admin Framework | 2 |
-| 120 | Screenshots | 2 |
-| 121 | NSColorPanel | 2 |
-| 122 | NetFSFramework | 2 |
-| 123 | IOGraphics | 2 |
-| 124 | otool | 2 |
-| 125 | Metal | 2 |
-| 126 | Sync Services | 2 |
-| 127 | Watch App | 2 |
-| 128 | TV App | 2 |
-| 129 | IOSurfaceAccelerator | 2 |
-| 130 | libxslt | 2 |
-| 131 | WebKit Storage | 2 |
-| 132 | AuthKit | 2 |
-| 133 | DriverKit | 2 |
-| 134 | AppleDouble | 2 |
-| 135 | MobileAccessoryUpdater | 2 |
-| 136 | cd9660 | 2 |
-| 137 | BackgroundAssets | 2 |
-| 138 | Managed Configuration | 2 |
-| 139 | Authentication Services | 2 |
-| 140 | copyfile | 2 |
-| 141 | MobileBackup | 2 |
-| 142 | Carbon Core | 2 |
-| 143 | autofs | 2 |
-| 144 | iTunes Store | 1 |
-| 145 | Keynote | 1 |
-| 146 | Pages | 1 |
-| 147 | libexpat | 1 |
-| 148 | brotli | 1 |
-| 149 | Time Machine | 1 |
-| 150 | Core Image | 1 |
-| 151 | IOSurface | 1 |
-| 152 | USB | 1 |
-| 153 | SoftRAID | 1 |
-| 154 | Screen Sharing | 1 |
-| 155 | Help Viewer | 1 |
-| 156 | CVMS | 1 |
-| 157 | ReplayKit | 1 |
-| 158 | ncurses | 1 |
-| 159 | AirPort | 1 |
-| 160 | IOStorageFamily | 1 |
-| 161 | zsh | 1 |
-| 162 | DiskArbitration | 1 |
-| 163 | Thread | 1 |
-| 164 | Instruments | 1 |
-| 165 | CoreDevice | 1 |
-| 166 | Safety Check | 1 |
-| 167 | Files | 1 |
-| 168 | LinkPresentation | 1 |
-| 169 | WebKit JavaScript Bindings | 1 |
-| 170 | RemoteManagement | 1 |
-| 171 | SwiftUI | 1 |
-| 172 | MediaAnalysis | 1 |
-| 173 | AirPlay | 1 |
-| 174 | rapportd | 1 |
-| 175 | Notification Center | 1 |
-| 176 | Voice Control | 1 |
-| 177 | Setup Assistant | 1 |
-| 178 | Call History | 1 |
-| 179 | StoreKit | 1 |
-| 180 | Photos | 1 |
-| 181 | Weather | 1 |
-| 182 | Live Captions | 1 |
-| 183 | Vision | 1 |
-| 184 | CFNetwork | 1 |
-| 185 | VoiceOver | 1 |
-| 186 | NSOpenPanel | 1 |
-| 187 | Focus | 1 |
-| 188 | AppleEvents | 1 |
-| 189 | AppleScript | 1 |
-| 190 | WebKit Sandboxing | 1 |
-| 191 | MigrationKit | 1 |
-| 192 | Notes | 1 |
-| 193 | File System | 1 |
-| 194 | Find My | 1 |
-| 195 | SystemMigration | 1 |
-| 196 | UIFoundation | 1 |
-| 197 | AMD | 1 |
-| 198 | Phone | 1 |
-| 199 | 802.1X | 1 |
-| 200 | Clipboard | 1 |
-| 201 | GeoServices | 1 |
-| 202 | Privacy | 1 |
-| 203 | DeviceLink | 1 |
-| 204 | Simulator | 1 |
-| 205 | Diagnostics | 1 |
-| 206 | Calling Framework | 1 |
-| 207 | App Protection | 1 |
-| 208 | Networking | 1 |
-| 209 | zip | 1 |
-| 210 | zlib | 1 |
-| 211 | Mail Drafts | 1 |
-| 212 | xar | 1 |
-| 213 | Terminal | 1 |
-| 214 | Notification Services | 1 |
-| 215 | Status Bar | 1 |
-| 216 | Network Extensions | 1 |
-| 217 | CoreAnimation | 1 |
-| 218 | WidgetKit | 1 |
-| 219 | libc | 1 |
-| 220 | UserAccountUpdater | 1 |
-| 221 | Installer | 1 |
-| 222 | Accelerate | 1 |
-| 223 | IOSkywalkFamily | 1 |
-| 224 | AirDrop | 1 |
-| 225 | Assets | 1 |
-| 226 | FaceTime | 1 |
-| 227 | CoreDrag | 1 |
-| 228 | Filters | 1 |
-| 229 | Core Services | 1 |
-| 230 | Touch Bar | 1 |
-| 231 | CoreMedia Video Toolbox | 1 |
-| 232 | Web Extensions | 1 |
-| 233 | CoreMotion | 1 |
-| 234 | Data Detectors UI | 1 |
-| 235 | Single Sign-On | 1 |
-| 236 | LoginWindow | 1 |
-| 237 | Net-SNMP | 1 |
-| 238 | CoreVideo | 1 |
-| 239 | Pro Res | 1 |
-| 240 | CloudAttestation | 1 |
-| 241 | odproxyd | 1 |
-| 242 | Accounts Framework | 1 |
-| 243 | Libnotify | 1 |
-| 244 | FrontBoard | 1 |
-| 245 | WorkoutKit | 1 |
-| 246 | Image Capture | 1 |
-| 247 | WebKit History | 1 |
-| 248 | iWork | 1 |
-| 249 | SoftwareUpdate | 1 |
-| 250 | CoreServicesUIAgent | 1 |
-| 251 | Xcode IDE | 1 |
-| 252 | Reminders | 1 |
-| 253 | Wallet | 1 |
-| 254 | Graphics | 1 |
-| 255 | AccessorySetupKit | 1 |
-| 256 | Symptom Framework | 1 |
-| 257 | Kext Management | 1 |
-| 258 | AppleFDEKeyStore | 1 |
-| 259 | file_cmds | 1 |
-| 260 | Automator | 1 |
-| 261 | Keychain Access | 1 |
-| 262 | Virtualization | 1 |
-| 263 | QuartzCore | 1 |
-| 264 | AppKit | 1 |
-| 265 | OpenBSM | 1 |
-| 266 | TextKit | 1 |
-| 267 | Software Update | 1 |
-| 268 | DeviceCheck | 1 |
-| 269 | XPC | 1 |
-| 270 | CoreML | 1 |
-| 271 | Wi-Fi Connectivity | 1 |
-| 272 | Camera | 1 |
-| 273 | Time Zone | 1 |
-| 274 | Siri Suggestions | 1 |
-| 275 | Safe Browsing | 1 |
-| 276 | NSDocument | 1 |
-| 277 | Grapher | 1 |
-| 278 | IOAcceleratorFamily | 1 |
-| 279 | libcryptex | 1 |
-| 280 | Xcode | 1 |
-| 281 | System Preferences | 1 |
-| 282 | MobileGestalt | 1 |
+| 1 | WebKit | 148 |
+| 2 | Kernel | 136 |
+| 3 | ImageIO | 61 |
+| 4 | Model I/O | 38 |
+| 5 | SceneKit | 25 |
+| 6 | Security | 24 |
+| 7 | Spotlight | 22 |
+| 8 | SMB | 22 |
+| 9 | HFS | 20 |
+| 10 | CUPS | 20 |
+| 11 | CoreMedia | 20 |
+| 12 | AVEVideoEncoder | 18 |
+| 13 | Siri | 17 |
+| 14 | Bluetooth | 16 |
+| 15 | Audio | 16 |
+| 16 | Wi-Fi | 16 |
+| 17 | udf | 15 |
+| 18 | CoreStorage | 15 |
+| 19 | Screen Sharing Server | 13 |
+| 20 | CoreAudio | 13 |
+| 21 | Shortcuts | 12 |
+| 22 | LaunchServices | 12 |
+| 23 | PackageKit | 12 |
+| 24 | APFS | 12 |
+| 25 | Disk Images | 12 |
+| 26 | Apple Neural Engine | 12 |
+| 27 | CoreServices | 11 |
+| 28 | Mail | 11 |
+| 29 | Messages | 11 |
+| 30 | WebRTC | 11 |
+| 31 | Heimdal | 10 |
+| 32 | App Store | 10 |
+| 33 | StorageKit | 10 |
+| 34 | CoreUI | 10 |
+| 35 | Multi-Touch | 9 |
+| 36 | Remote Management | 9 |
+| 37 | DesktopServices | 9 |
+| 38 | libxpc | 9 |
+| 39 | Accounts | 9 |
+| 40 | System Settings | 9 |
+| 41 | GPU Drivers | 9 |
+| 42 | mDNSResponder | 9 |
+| 43 | Foundation | 9 |
+| 44 | Photos Storage | 8 |
+| 45 | AppleMobileFileIntegrity | 8 |
+| 46 | CoreGraphics | 8 |
+| 47 | Contacts | 8 |
+| 48 | RealityKit | 7 |
+| 49 | FontParser | 7 |
+| 50 | Printing | 7 |
+| 51 | iCloud | 7 |
+| 52 | BOM | 7 |
+| 53 | Sandbox | 7 |
+| 54 | WebDAV | 7 |
+| 55 | apache | 6 |
+| 56 | AppleAVD | 6 |
+| 57 | IOKit | 6 |
+| 58 | Storage | 6 |
+| 59 | quarantine | 6 |
+| 60 | IOGPUFamily | 6 |
+| 61 | TCC | 6 |
+| 62 | MediaRemote | 6 |
+| 63 | Accessibility | 6 |
+| 64 | Game Center | 6 |
+| 65 | curl | 5 |
+| 66 | WindowServer | 5 |
+| 67 | Compression | 5 |
+| 68 | smbx | 5 |
+| 69 | AppleRAID | 5 |
+| 70 | Xsan | 5 |
+| 71 | UIKit | 5 |
+| 72 | exFAT | 5 |
+| 73 | Crash Reporter | 5 |
+| 74 | GPUTools | 5 |
+| 75 | IOSurfaceAccelerator | 5 |
+| 76 | AppleJPEG | 5 |
+| 77 | Telephony | 5 |
+| 78 | Archive Utility | 5 |
+| 79 | Sandbox Profiles | 5 |
+| 80 | Apple Account | 5 |
+| 81 | Baseband | 5 |
+| 82 | ColorSync | 4 |
+| 83 | IOMobileFrameBuffer | 4 |
+| 84 | IOHIDFamily | 4 |
+| 85 | libarchive | 4 |
+| 86 | ppp | 4 |
+| 87 | WebKit Canvas | 4 |
+| 88 | WebKit Process Model | 4 |
+| 89 | App Intents | 4 |
+| 90 | CloudKit | 4 |
+| 91 | NSOpenPanel | 4 |
+| 92 | WebKit Storage | 4 |
+| 93 | Apple Intelligence | 4 |
+| 94 | Icons | 3 |
+| 95 | File Bookmark | 3 |
+| 96 | Maps | 3 |
+| 97 | dyld | 3 |
+| 98 | configd | 3 |
+| 99 | CoreSymbolication | 3 |
+| 100 | Core Bluetooth | 3 |
+| 101 | Calendar | 3 |
+| 102 | CoreText | 3 |
+| 103 | CFNetwork | 3 |
+| 104 | CoreUtils | 3 |
+| 105 | libxslt | 3 |
+| 106 | Music | 3 |
+| 107 | AppleDouble | 3 |
+| 108 | cd9660 | 3 |
+| 109 | Virtualization | 3 |
+| 110 | FaceTime | 3 |
+| 111 | Secure Exclaves | 3 |
+| 112 | Safari | 3 |
+| 113 | NetAuth | 3 |
+| 114 | Quick Look | 3 |
+| 115 | NetworkExtension | 3 |
+| 116 | ATS | 3 |
+| 117 | afpfs | 3 |
+| 118 | Accelerate Framework | 3 |
+| 119 | Books | 2 |
+| 120 | AirPlay | 2 |
+| 121 | Time Machine | 2 |
+| 122 | Control Center | 2 |
+| 123 | Directory Utility | 2 |
+| 124 | SecurityAgent | 2 |
+| 125 | Screen Sharing | 2 |
+| 126 | ReplayKit | 2 |
+| 127 | AirPort | 2 |
+| 128 | ArchiveService | 2 |
+| 129 | DiskArbitration | 2 |
+| 130 | Wallet | 2 |
+| 131 | HomeKit | 2 |
+| 132 | Instruments | 2 |
+| 133 | CoreDevice | 2 |
+| 134 | Screen Time | 2 |
+| 135 | SpringBoard | 2 |
+| 136 | Power Management | 2 |
+| 137 | Notes | 2 |
+| 138 | FileProvider | 2 |
+| 139 | rapportd | 2 |
+| 140 | Installer | 2 |
+| 141 | Setup Assistant | 2 |
+| 142 | xar | 2 |
+| 143 | LoginWindow | 2 |
+| 144 | AMD | 2 |
+| 145 | Keychain Access | 2 |
+| 146 | Image Capture | 2 |
+| 147 | Xcode | 2 |
+| 148 | AppleFSCompression | 2 |
+| 149 | Software Update | 2 |
+| 150 | Pro Res | 2 |
+| 151 | Focus | 2 |
+| 152 | FrontBoard | 2 |
+| 153 | Always-On Processor | 2 |
+| 154 | AppKit | 2 |
+| 155 | libcryptex | 2 |
+| 156 | CoreAnimation | 2 |
+| 157 | AppleKeyStore | 2 |
+| 158 | Admin Framework | 2 |
+| 159 | Screenshots | 2 |
+| 160 | NSColorPanel | 2 |
+| 161 | NetFSFramework | 2 |
+| 162 | IOGraphics | 2 |
+| 163 | otool | 2 |
+| 164 | Metal | 2 |
+| 165 | Sync Services | 2 |
+| 166 | Watch App | 2 |
+| 167 | TV App | 2 |
+| 168 | AuthKit | 2 |
+| 169 | DriverKit | 2 |
+| 170 | MobileAccessoryUpdater | 2 |
+| 171 | BackgroundAssets | 2 |
+| 172 | Managed Configuration | 2 |
+| 173 | Authentication Services | 2 |
+| 174 | copyfile | 2 |
+| 175 | MobileBackup | 2 |
+| 176 | Carbon Core | 2 |
+| 177 | autofs | 2 |
+| 178 | iTunes Store | 1 |
+| 179 | Keynote | 1 |
+| 180 | Pages | 1 |
+| 181 | libexpat | 1 |
+| 182 | brotli | 1 |
+| 183 | SharedFileList | 1 |
+| 184 | Core Image | 1 |
+| 185 | IOSurface | 1 |
+| 186 | USB | 1 |
+| 187 | SoftRAID | 1 |
+| 188 | Help Viewer | 1 |
+| 189 | CVMS | 1 |
+| 190 | ncurses | 1 |
+| 191 | IOStorageFamily | 1 |
+| 192 | zsh | 1 |
+| 193 | GlobalPreferences | 1 |
+| 194 | Thread | 1 |
+| 195 | Remote Control | 1 |
+| 196 | Safety Check | 1 |
+| 197 | Files | 1 |
+| 198 | LinkPresentation | 1 |
+| 199 | WebKit JavaScript Bindings | 1 |
+| 200 | Power Services | 1 |
+| 201 | RemoteManagement | 1 |
+| 202 | SwiftUI | 1 |
+| 203 | IOKit SCSI | 1 |
+| 204 | libresolv | 1 |
+| 205 | MediaAnalysis | 1 |
+| 206 | Performance Trace | 1 |
+| 207 | syslog | 1 |
+| 208 | Local Authentication | 1 |
+| 209 | Unmount Assistant | 1 |
+| 210 | sysdiagnose | 1 |
+| 211 | Kerberos | 1 |
+| 212 | Disk Utility | 1 |
+| 213 | Wallpaper | 1 |
+| 214 | Safari Downloads | 1 |
+| 215 | Xcode Cloud | 1 |
+| 216 | mBoot | 1 |
+| 217 | Analytics | 1 |
+| 218 | rsync | 1 |
+| 219 | Notifications | 1 |
+| 220 | CoreAccessories | 1 |
+| 221 | OpenSSH | 1 |
+| 222 | Feedback Assistant | 1 |
+| 223 | LibreSSL | 1 |
+| 224 | Compute Graph | 1 |
+| 225 | Logging | 1 |
+| 226 | CoreMedia Playback | 1 |
+| 227 | CoreIO | 1 |
+| 228 | IOThunderboltFamily | 1 |
+| 229 | fsck_msdos | 1 |
+| 230 | Apple Software Restore | 1 |
+| 231 | BackBoardServices | 1 |
+| 232 | CoreSpeech | 1 |
+| 233 | Notification Center | 1 |
+| 234 | Voice Control | 1 |
+| 235 | Call History | 1 |
+| 236 | StoreKit | 1 |
+| 237 | Photos | 1 |
+| 238 | Weather | 1 |
+| 239 | Live Captions | 1 |
+| 240 | Vision | 1 |
+| 241 | VoiceOver | 1 |
+| 242 | AppleEvents | 1 |
+| 243 | AppleScript | 1 |
+| 244 | WebKit Sandboxing | 1 |
+| 245 | MigrationKit | 1 |
+| 246 | File System | 1 |
+| 247 | Find My | 1 |
+| 248 | SystemMigration | 1 |
+| 249 | UIFoundation | 1 |
+| 250 | Phone | 1 |
+| 251 | 802.1X | 1 |
+| 252 | Clipboard | 1 |
+| 253 | GeoServices | 1 |
+| 254 | Privacy | 1 |
+| 255 | DeviceLink | 1 |
+| 256 | Simulator | 1 |
+| 257 | Diagnostics | 1 |
+| 258 | Calling Framework | 1 |
+| 259 | App Protection | 1 |
+| 260 | Networking | 1 |
+| 261 | zip | 1 |
+| 262 | zlib | 1 |
+| 263 | Mail Drafts | 1 |
+| 264 | Terminal | 1 |
+| 265 | Notification Services | 1 |
+| 266 | Status Bar | 1 |
+| 267 | Network Extensions | 1 |
+| 268 | WidgetKit | 1 |
+| 269 | libc | 1 |
+| 270 | UserAccountUpdater | 1 |
+| 271 | Accelerate | 1 |
+| 272 | IOSkywalkFamily | 1 |
+| 273 | AirDrop | 1 |
+| 274 | Assets | 1 |
+| 275 | CoreDrag | 1 |
+| 276 | Filters | 1 |
+| 277 | Core Services | 1 |
+| 278 | Touch Bar | 1 |
+| 279 | CoreMedia Video Toolbox | 1 |
+| 280 | Web Extensions | 1 |
+| 281 | CoreMotion | 1 |
+| 282 | Data Detectors UI | 1 |
+| 283 | Single Sign-On | 1 |
+| 284 | Net-SNMP | 1 |
+| 285 | CoreVideo | 1 |
+| 286 | CloudAttestation | 1 |
+| 287 | odproxyd | 1 |
+| 288 | Accounts Framework | 1 |
+| 289 | Libnotify | 1 |
+| 290 | WorkoutKit | 1 |
+| 291 | WebKit History | 1 |
+| 292 | iWork | 1 |
+| 293 | SoftwareUpdate | 1 |
+| 294 | CoreServicesUIAgent | 1 |
+| 295 | Xcode IDE | 1 |
+| 296 | Reminders | 1 |
+| 297 | Graphics | 1 |
+| 298 | AccessorySetupKit | 1 |
+| 299 | Symptom Framework | 1 |
+| 300 | Kext Management | 1 |
+| 301 | AppleFDEKeyStore | 1 |
+| 302 | file_cmds | 1 |
+| 303 | Automator | 1 |
+| 304 | QuartzCore | 1 |
+| 305 | OpenBSM | 1 |
+| 306 | TextKit | 1 |
+| 307 | DeviceCheck | 1 |
+| 308 | XPC | 1 |
+| 309 | CoreML | 1 |
+| 310 | Wi-Fi Connectivity | 1 |
+| 311 | Camera | 1 |
+| 312 | Time Zone | 1 |
+| 313 | Siri Suggestions | 1 |
+| 314 | Safe Browsing | 1 |
+| 315 | NSDocument | 1 |
+| 316 | Grapher | 1 |
+| 317 | IOAcceleratorFamily | 1 |
+| 318 | System Preferences | 1 |
+| 319 | MobileGestalt | 1 |
